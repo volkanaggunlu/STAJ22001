@@ -1,0 +1,8 @@
+Başlangıç: 9 zincir
+Sıra 1: Geri dön, ilk 2 zinciri atlayarak 7 ikili trabzan,
+Sıra 2-10: 2 zincir, 7 ikili trabzan
+Sıra 11: renk değiştir, 2 zincir, 7 ikili trabzan
+Sıra 12-20: 2 zincir, 7 ikili trabzan
+
+Atkı istediğiniz boya gelene kadar sıra 11-20'yi tekrar edin, yani 10 sırada bir renk değiştirerek devam edin.
+Görseldeki atkının uzunluğu 2 metre

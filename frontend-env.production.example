@@ -1,0 +1,52 @@
+# Frontend Environment Variables Example
+# Bu dosyayı sunucuda .env.local olarak kopyalayın ve gerçek değerlerle doldurun
+
+# API Configuration
+NEXT_PUBLIC_API_BASE_URL=https://shop.acikatolye.com.tr/api
+API_BASE_URL=https://shop.acikatolye.com.tr/api
+
+# Base URLs
+NEXT_PUBLIC_NEXT_BASE_URL=https://shop.acikatolye.com.tr
+
+# Currency and Display Settings
+NEXT_PUBLIC_CURRENCY_SYMBOL=₺
+NEXT_PUBLIC_PHONE_NUMBER=05306070166
+
+# Shipping & Discount Configuration (must match backend values)
+NEXT_PUBLIC_FREE_SHIPPING_THRESHOLD=500
+NEXT_PUBLIC_FREE_ROSE_THRESHOLD=300
+NEXT_PUBLIC_FREE_MYSTERY_GIFT_THRESHOLD=800
+NEXT_PUBLIC_DISCOUNT_MID_THRESHOLD=600
+NEXT_PUBLIC_DISCOUNT_LAST_THRESHOLD=1000
+NEXT_PUBLIC_MID_THRESHOLD_DISCOUNT_AMOUNT=50
+NEXT_PUBLIC_LAST_THRESHOLD_DISCOUNT_AMOUNT=100
+NEXT_PUBLIC_SHIPPING_COST=30
+
+# Marketing & Analytics
+NEXT_PUBLIC_META_PIXEL_ID=your_meta_pixel_id
+NEXT_PUBLIC_KLAVIYO_PUBLIC_KEY=your_klaviyo_public_key
+
+# Payment Configuration (Server-side only - no NEXT_PUBLIC)
+MERCHANT_ID=your_merchant_id
+MERCHANT_KEY=your_merchant_key
+MERCHANT_SALT=your_merchant_salt
+MERCHANT_OK_URL=https://shop.acikatolye.com.tr/odeme-basarili
+MERCHANT_FAIL_URL=https://shop.acikatolye.com.tr/odeme-basarisiz
+QNB_OK_URL=https://shop.acikatolye.com.tr/odeme-basarili
+
+# Cargo Integration
+BASIT_KARGO_TOKEN=your_basit_kargo_token
+
+# Test Mode (0 for production, 1 for test)
+TEST_MODE=0
+
+# Marketing Integrations
+CONVERSION_API_TOKEN=your_conversion_api_token
+KLAVIYO_PRIVATE_KEY=your_klaviyo_private_key
+
+# System
+NODE_ENV=production
+UNDER_MAINTENANCE=0
+
+# Domain Settings
+ALLOWED_DOMAIN=shop.acikatolye.com.tr 

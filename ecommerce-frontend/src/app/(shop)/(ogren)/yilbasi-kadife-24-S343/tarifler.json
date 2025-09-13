@@ -1,0 +1,654 @@
+[
+    {
+        "name": "Kardan Adam Amigurumi",
+        "image": "kardan_adam.webp",
+        "recipe": [
+            {
+                "title": "Kafa ve Gövdesi",
+                "steps": [
+                    { "row": "1", "instruction": "6 sık iğneli sihirli halka", "stitches": 6
+                    },
+                    { "row": "2", "instruction": "Artırma 6 kez tekrarla", "stitches": 12
+                    },
+                    { "row": "3", "instruction": "(Sık iğne, artırma) 6 kez tekrarla", "stitches": 18
+                    },
+                    { "row": "4", "instruction": "(İki sık iğne, artırma) 6 kez tekrarla", "stitches": 24
+                    },
+                    { "row": "5", "instruction": "(3 sık iğne, artırma) 6 kez tekrarla", "stitches": 30
+                    },
+                    { "row": "6-9", "instruction": "Tüm ilmeklere sık iğne", "stitches": 30
+                    },
+                    { "row": "10", "instruction": "(3 sık iğne, eksiltme) 6 kez tekrarla", "stitches": 24
+                    },
+                    { "row": "11", "instruction": "(2 sık iğne, eksiltme) 6 kez tekrarla", "stitches": 18
+                    },
+                    { "row": "12", "instruction": "(Sık iğne, eksiltme) 6 kez tekrarla", "stitches": 12
+                    },
+                    { "row": "13", "instruction": "(Sık iğne, artırma) 6 kez tekrarla", "stitches": 18
+                    },
+                    { "row": "14", "instruction": "(2 sık iğne, artırma) 6 kez tekrarla", "stitches": 24
+                    },
+                    { "row": "15", "instruction": "(3 sık iğne, artırma) 6 kez tekrarla", "stitches": 30
+                    },
+                    { "row": "16", "instruction": "(4 sık iğne, artırma) 6 kez tekrarla", "stitches": 36
+                    },
+                    { "row": "17-20", "instruction": "Tüm ilmeklere sık iğne", "stitches": 36
+                    },
+                    { "row": "21", "instruction": "(4 sık iğne, eksiltme) 6 kez tekrarla", "stitches": 30
+                    },
+                    { "row": "22", "instruction": "(3 sık iğne, eksiltme) 6 kez tekrarla", "stitches": 24
+                    },
+                    { "row": "23", "instruction": "(2 sık iğne, eksiltme) 6 kez tekrarla", "stitches": 18
+                    },
+                    { "row": "24", "instruction": "(Sık iğne, eksiltme) 6 kez tekrarla", "stitches": 12
+                    },
+                    { "row": "25", "instruction": "Eksiltme 6 kez tekrarla", "stitches": 6
+                    }
+                ]
+            },
+            {
+                "title": "Şapkası",
+                "steps": [
+                    { "row": null, "instruction": "Beyaz ip ile başlayın.", "stitches": null
+                    },
+                    { "row": "1", "instruction": "6 sık iğneli sihirli halka", "stitches": 6
+                    },
+                    { "row": "2", "instruction": "Artırma 6 kez tekrarla", "stitches": 12
+                    },
+                    { "row": "3-4", "instruction": "Tüm ilmeklere sık iğne", "stitches": 12
+                    },
+                    { "row": "5", "instruction": "Eksiltme 6 kez tekrarla", "stitches": 6
+                    },
+                    {"row": null, "instruction": "Kırmızı ipe geçin", "stitches": null
+                    },
+                    { "row": "6", "instruction": "Tüm ilmeklere sık iğne", "stitches": 6
+                    },
+                    { "row": "7", "instruction": "(2 sık iğne, artırma) 2 kez tekrarla", "stitches": 8
+                    },
+                    { "row": "8", "instruction": "(3 sık iğne, artırma) 2 kez tekrarla", "stitches": 10
+                    },
+                    { "row": "9", "instruction": "(4 sık iğne, artırma) 2 kez tekrarla", "stitches": 12
+                    },
+                    { "row": "10", "instruction": "(5 sık iğne, artırma) 2 kez tekrarla", "stitches": 14
+                    },
+                    { "row": "11", "instruction": "(6 sık iğne, artırma) 2 kez tekrarla", "stitches": 16
+                    },
+                    { "row": "12", "instruction": "(7 sık iğne, artırma) 2 kez tekrarla", "stitches": 18
+                    },
+                    { "row": "13", "instruction": "(2 sık iğne, artırma) 6 kez tekrarla", "stitches": 24
+                    },
+                    { "row": "14", "instruction": "(3 sık iğne, artırma) 6 kez tekrarla", "stitches": 30
+                    },
+                    { "row": "15-16", "instruction": "Tüm ilmeklere sık iğne", "stitches": 30
+                    },
+                    { "row": "17", "instruction": "Tüm ilmeklere tırabzan", "stitches": 30
+                    },
+                    { "row": null, "instruction": "Dikmek için kuyruk bırakarak kapatın.", "stitches": null
+                    }
+                ]
+            },
+            {
+                "title": "Atkısı",
+                "steps": [
+                    { "row": null, "instruction": "Zincir 50", "stitches": 50
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "name": "Bere",
+        "image": "bere.webp",
+        "recipe": [
+            {
+                "title": "Bere",
+                "steps": [
+                    {
+                        "row": null,
+                        "instruction": "Başlangıç: 36 zincir",
+                        "stitches": null
+                    },
+                    {
+                        "row": null,
+                        "instruction": "UYARI: SADECE İLMEKLERİN ÖN DÜĞÜMLERİNE BATARAK İLERLEYİN",
+                        "stitches": null
+                    },
+                    {
+                        "row": "1",
+                        "instruction": "Geri dön, ilk zinciri atlayıp 33 tırabzan",
+                        "stitches": 33
+                    },
+                    {
+                        "row": "2",
+                        "instruction": "1 zincir, 35 tırabzan",
+                        "stitches": 35
+                    },
+                    {
+                        "row": "3",
+                        "instruction": "Renk değiştir, 1 zincir, 35 tırabzan",
+                        "stitches": 35
+                    },
+                    {
+                        "row": "4",
+                        "instruction": "1 zincir, 35 tırabzan",
+                        "stitches": 35
+                    },
+                    {
+                        "row": null,
+                        "instruction": "Sıra 3 ve 4'ü bere kafanızın ölçüsüne gelene kadar tekrar edin (2 sırada bir renk değiştirerek devam edin).",
+                        "stitches": null
+                    },
+                    {
+                        "row": null,
+                        "instruction": "Kafanızın etrafına tutarak ölçün, istediğiniz ölçüye geldiğinde tamamını başlangıç kenarı ile birleştirin.",
+                        "stitches": null
+                    },
+                    {
+                        "row": null,
+                        "instruction": "Tepe kısmını iğne ile büzüştürerek dikin.",
+                        "stitches": null
+                    }
+                ]
+            }
+        ]
+    },    
+    {
+        "name": "İnce Atkı",
+        "image": "ince_atki.webp",
+        "recipe": [
+            {
+                "title": "Atkı",
+                "steps": [
+                    {
+                        "row": null,
+                        "instruction": "Başlangıç: 9 zincir",
+                        "stitches": null
+                    },
+                    {
+                        "row": "1",
+                        "instruction": "Geri dön, ilk 2 zinciri atlayarak 7 ikili trabzan",
+                        "stitches": 7
+                    },
+                    {
+                        "row": "2-10",
+                        "instruction": "2 zincir, 7 ikili trabzan",
+                        "stitches": 7
+                    },
+                    {
+                        "row": "11",
+                        "instruction": "Renk değiştir, 2 zincir, 7 ikili trabzan",
+                        "stitches": 7
+                    },
+                    {
+                        "row": "12-20",
+                        "instruction": "2 zincir, 7 ikili trabzan",
+                        "stitches": 7
+                    },
+                    {
+                        "row": null,
+                        "instruction": "Atkı istediğiniz boya gelene kadar sıra 11-20'yi tekrar edin, yani 10 sırada bir renk değiştirerek devam edin.",
+                        "stitches": null
+                    },
+                    {
+                        "row": null,
+                        "instruction": "Görseldeki atkının uzunluğu 2 metre",
+                        "stitches": null
+                    }
+                ]
+            }
+        ]
+    },    
+    {
+        "name": "Kalın Atkı",
+        "image": null,
+        "recipe": [
+            {
+                "title": "Atkı",
+                "steps": [
+                    {
+                        "row": null,
+                        "instruction": "Başlangıç: 15 zincir",
+                        "stitches": null
+                    },
+                    {
+                        "row": "1",
+                        "instruction": "Geri dön, ilk 2 zinciri atlayarak 13 ikili trabzan",
+                        "stitches": 13
+                    },
+                    {
+                        "row": "2-15",
+                        "instruction": "2 zincir, 13 ikili trabzan",
+                        "stitches": 13
+                    },
+                    {
+                        "row": "16",
+                        "instruction": "Renk değiştir, 2 zincir, 13 ikili trabzan",
+                        "stitches": 13
+                    },
+                    {
+                        "row": "17-30",
+                        "instruction": "2 zincir, 13 ikili trabzan",
+                        "stitches": 13
+                    },
+                    {
+                        "row": null,
+                        "instruction": "Atkı istediğiniz boya gelene kadar sıra 16-30'u tekrar edin, yani 15 sırada bir renk değiştirerek devam edin.",
+                        "stitches": null
+                    },
+                    {
+                        "row": null,
+                        "instruction": "Atkının uzunluğu 2 metre",
+                        "stitches": null
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "name": "Yılbaşı Süsü",
+        "image": "yilbasi_susu.webp",
+        "recipe": [
+            {
+                "title": "Çam",
+                "steps": [
+                    {
+                        "row": null,
+                        "instruction": "10 zincir",
+                        "stitches": null
+                    },
+                    {
+                        "row": null,
+                        "instruction": "Geri dön, 1 sık iğne, tırabzan",
+                        "stitches": null
+                    },
+                    {
+                        "row": null,
+                        "instruction": "İkili tırabzan, ikili tırabzan",
+                        "stitches": null
+                    },
+                    {
+                        "row": null,
+                        "instruction": "Üçlü tırabzan, ikili tırabzan",
+                        "stitches": null
+                    },
+                    {
+                        "row": null,
+                        "instruction": "İkili tırabzan, tırabzan, tırabzan",
+                        "stitches": null
+                    },
+                    {
+                        "row": null,
+                        "instruction": "4 zincir, geri dön",
+                        "stitches": null
+                    },
+                    {
+                        "row": null,
+                        "instruction": "İlk boşluğa bat. 1 sık iğne",
+                        "stitches": null
+                    },
+                    {
+                        "row": null,
+                        "instruction": "Yandaki boşluğa 1 tırabzan",
+                        "stitches": null
+                    },
+                    {
+                        "row": null,
+                        "instruction": "4 zincir, tırabzana bat",
+                        "stitches": null
+                    },
+                    {
+                        "row": null,
+                        "instruction": "Yandaki boşluğa 1 sık iğne ardından 1 sık iğne daha",
+                        "stitches": null
+                    },
+                    {
+                        "row": null,
+                        "instruction": "Tırabzan, tırabzanın içine 4 zincir ve bat.",
+                        "stitches": null
+                    },
+                    {
+                        "row": null,
+                        "instruction": "En baştaki boşluğa 1 sık iğne",
+                        "stitches": null
+                    },
+                    {
+                        "row": null,
+                        "instruction": "4 zincir, çamın tepesi boyunca hep aynı boşluğun az ilerisine bat",
+                        "stitches": null
+                    },
+                    {
+                        "row": null,
+                        "instruction": "1 sık iğne, 1 tırabzan",
+                        "stitches": null
+                    },
+                    {
+                        "row": null,
+                        "instruction": "4 zincir, tırabzana bat",
+                        "stitches": null
+                    },
+                    {
+                        "row": null,
+                        "instruction": "1 sık iğne, 1 sık iğne daha",
+                        "stitches": null
+                    },
+                    {
+                        "row": null,
+                        "instruction": "1 tırabzan, 4 zincir, tırabzana bat",
+                        "stitches": null
+                    },
+                    {
+                        "row": null,
+                        "instruction": "1 sık iğne, 1 sık iğne daha",
+                        "stitches": null
+                    },
+                    {
+                        "row": null,
+                        "instruction": "4 zincir, aynı yere bat.",
+                        "stitches": null
+                    },
+                    {
+                        "row": null,
+                        "instruction": "İlmek kaydırarak çıkar.",
+                        "stitches": null
+                    },
+                    {
+                        "row": null,
+                        "instruction": "1 zincir çekerek ipi kopart.",
+                        "stitches": null
+                    }
+                ]
+            },
+            {
+                "title": "Kalp",
+                "steps": [
+                    {
+                        "row": null,
+                        "instruction": "Sihirli halka",
+                        "stitches": null
+                    },
+                    {
+                        "row": null,
+                        "instruction": "Halka içine 3 tırabzan",
+                        "stitches": null
+                    },
+                    {
+                        "row": null,
+                        "instruction": "İkili tırabzan",
+                        "stitches": null
+                    },
+                    {
+                        "row": null,
+                        "instruction": "3 üçlü tırabzan",
+                        "stitches": null
+                    },
+                    {
+                        "row": null,
+                        "instruction": "3 ikili tırabzan",
+                        "stitches": null
+                    },
+                    {
+                        "row": null,
+                        "instruction": "2 zincir",
+                        "stitches": null
+                    },
+                    {
+                        "row": null,
+                        "instruction": "3 ikili tırabzan",
+                        "stitches": null
+                    },
+                    {
+                        "row": null,
+                        "instruction": "3 üçlü tırabzan",
+                        "stitches": null
+                    },
+                    {
+                        "row": null,
+                        "instruction": "3 ikili tırabzan",
+                        "stitches": null
+                    },
+                    {
+                        "row": null,
+                        "instruction": "2 zincir çekip ilmek kaydırarak orta kısımda birleştir.",
+                        "stitches": null
+                    },
+                    {
+                        "row": null,
+                        "instruction": "Sihirli halkanın ipini çekerek küçült.",
+                        "stitches": null
+                    },
+                    {
+                        "row": null,
+                        "instruction": "İpi kes.",
+                        "stitches": null
+                    }
+                ]
+            },
+            {
+                "title": "Kar Tanesi",
+                "steps": [
+                    {
+                        "row": null,
+                        "instruction": "Sihirli halka",
+                        "stitches": null
+                    },
+                    {
+                        "row": null,
+                        "instruction": "Halka içine 8 ikili tırabzan",
+                        "stitches": null
+                    },
+                    {
+                        "row": null,
+                        "instruction": "İpi çekerek halkayı kapat.",
+                        "stitches": null
+                    },
+                    {
+                        "row": null,
+                        "instruction": "4 zincir",
+                        "stitches": null
+                    },
+                    {
+                        "row": null,
+                        "instruction": "İp almadan sık iğne yaparak aynı yere bat.",
+                        "stitches": null
+                    },
+                    {
+                        "row": null,
+                        "instruction": "Yan deliğe 1 sık iğne",
+                        "stitches": null
+                    },
+                    {
+                        "row": null,
+                        "instruction": "4 zincir çekerek aynı yere bat.",
+                        "stitches": null
+                    },
+                    {
+                        "row": null,
+                        "instruction": "Bir sonrakine sık iğne",
+                        "stitches": null
+                    },
+                    {
+                        "row": null,
+                        "instruction": "4 zincir, aynı yere bat.",
+                        "stitches": null
+                    },
+                    {
+                        "row": null,
+                        "instruction": "Sıra sonuna kadar (8 tane olana kadar) son iki adımı tekrarla.",
+                        "stitches": null
+                    }
+                ]
+            },
+            {
+                "title": "Yıldız",
+                "steps": [
+                    {
+                        "row": null,
+                        "instruction": "Sihirli halka",
+                        "stitches": null
+                    },
+                    {
+                        "row": null,
+                        "instruction": "12 sık iğne",
+                        "stitches": null
+                    },
+                    {
+                        "row": null,
+                        "instruction": "İpi çekerek halkayı kapat.",
+                        "stitches": null
+                    },
+                    {
+                        "row": null,
+                        "instruction": "5 zincir",
+                        "stitches": null
+                    },
+                    {
+                        "row": null,
+                        "instruction": "Geri dön, 1 sık iğne",
+                        "stitches": null
+                    },
+                    {
+                        "row": null,
+                        "instruction": "Tırabzan",
+                        "stitches": null
+                    },
+                    {
+                        "row": null,
+                        "instruction": "İkili tırabzan, ikili tırabzan",
+                        "stitches": null
+                    },
+                    {
+                        "row": null,
+                        "instruction": "Üçlü tırabzan",
+                        "stitches": null
+                    },
+                    {
+                        "row": null,
+                        "instruction": "1 sık iğne atlayıp, 2. sık iğneye batarak ve ilmek kaydırarak birleştir.",
+                        "stitches": null
+                    },
+                    {
+                        "row": null,
+                        "instruction": "5 zincir",
+                        "stitches": null
+                    },
+                    {
+                        "row": null,
+                        "instruction": "Önceki gibi geri dön, 1 sık iğne",
+                        "stitches": null
+                    },
+                    {
+                        "row": null,
+                        "instruction": "Tırabzan",
+                        "stitches": null
+                    },
+                    {
+                        "row": null,
+                        "instruction": "İkili tırabzan, ikili tırabzan",
+                        "stitches": null
+                    },
+                    {
+                        "row": null,
+                        "instruction": "Üçlü tırabzan",
+                        "stitches": null
+                    },
+                    {
+                        "row": null,
+                        "instruction": "1 sık iğne atlayıp, 2. sık iğneye batarak ve ilmek kaydırarak birleştir.",
+                        "stitches": null
+                    },
+                    {
+                        "row": null,
+                        "instruction": "Yıldızın 6 köşesi olana kadar son 6 adımı tekrarla.",
+                        "stitches": null
+                    }
+                ]
+            },
+            {
+                "title": "Süs Bağlantı Zinciri",
+                "steps": [
+                    {
+                        "row": null,
+                        "instruction": "15 zincir",
+                        "stitches": null
+                    },
+                    {
+                        "row": null,
+                        "instruction": "Ayrı 1 süs ör (çam, kalp, kar tanesi, yıldız vb.)",
+                        "stitches": null
+                    },
+                    {
+                        "row": null,
+                        "instruction": "",
+                        "stitches": null
+                    },
+                    {
+                        "row": null,
+                        "instruction": "Son 3 adımı istediğin uzunluğa gelene kadar tekrarla.",
+                        "stitches": null
+                    },
+                    {
+                        "row": null,
+                        "instruction": "İsterseniz kolaylık için ilk süs sayınızı belirleyip onları örün. Daha sonra bu adımı tamamlayın.",
+                        "stitches": null
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "name": "Boyunluk",
+        "image": null,
+        "recipe": [
+            {
+                "title": "Boyunluk",
+                "steps": [
+                    {
+                        "row": null,
+                        "instruction": "Başlangıç: 40 zincir",
+                        "stitches": null
+                    },
+                    {
+                        "row": null,
+                        "instruction": "Zincirin üstüne 38 ikili tırabzan",
+                        "stitches": null
+                    },
+                    {
+                        "row": null,
+                        "instruction": "Üst sıraya 2 zincirle geçilir.",
+                        "stitches": null
+                    },
+                    {
+                        "row": null,
+                        "instruction": "3 sıra aynı renk örülür.",
+                        "stitches": null
+                    },
+                    {
+                        "row": null,
+                        "instruction": "Renk değiştir. 4 sıra tırabzan.",
+                        "stitches": null
+                    },
+                    {
+                        "row": null,
+                        "instruction": "Renk değiştir. 8 sıra tırabzan.",
+                        "stitches": null
+                    },
+                    {
+                        "row": null,
+                        "instruction": "Renk değiştir. 9 sıra tırabzan.",
+                        "stitches": null
+                    },
+                    {
+                        "row": null,
+                        "instruction": "Renk değiştir. 10 sıra tırabzan.",
+                        "stitches": null
+                    },
+                    {
+                        "row": null,
+                        "instruction": "İki ucu sık iğne ile birleştir.",
+                        "stitches": null
+                    }
+                ]
+            }
+        ]
+    }
+]

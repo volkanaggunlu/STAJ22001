@@ -1,0 +1,276 @@
+# SelfYarns E-ticaret Frontend - Cursor Rules
+
+## Proje Genel Bilgileri
+Bu bir Next.js 14 tabanlı e-ticaret frontend uygulamasıdır.
+- **İş Alanı:** Örgü ve amigurumi kitleri satan e-ticaret sitesi (selfyarns.com)
+- **Framework:** Next.js 14 (App Router)
+- **Language:** TypeScript
+- **Styling:** TailwindCSS + Shadcn/ui + Radix UI
+- **Architecture:** Atomic Design Pattern
+
+## Teknik Stack & Bağımlılıklar
+- Next.js 14 (App Router)
+- TypeScript
+- TailwindCSS 
+- Shadcn/ui + Radix UI
+- Framer Motion (animasyonlar)
+- Axios (HTTP istekleri)
+- Zod (schema validation)
+- Recharts (grafikler)
+- Custom font: HWTArtz
+
+## Kod Yazım Kuralları
+
+### TypeScript & JavaScript
+- **MUTLAKA** TypeScript kullan, any tipinden kaçın
+- Interface'ler için PascalCase kullan
+- Zod ile schema validation yap
+- Async/await kullan, Promise.then() kullanma
+- Error handling mutlaka yap (try-catch)
+
+### Next.js Spesifik Kurallar
+- App Router kullan (pages router kullanma)
+- Server Components varsayılan olarak kullan
+- "use client" sadece gerektiğinde ekle
+- Metadata API kullan (SEO için)
+- next/image component'ini kullan (img tag kullanma)
+- Dynamic imports için next/dynamic kullan
+
+### Component Yapısı (Atomic Design)
+```
+src/components/
+├── ui/              # Shadcn UI bileşenleri
+├── atoms/           # Temel UI atomları (button, input, text)
+├── molecules/       # Birleşik bileşenler (search bar, card)
+├── organisms/       # Karmaşık bileşen grupları (header, product list)
+├── product/         # Ürün ile ilgili bileşenler
+├── filters/         # Filtreleme bileşenleri
+├── auth/            # Kimlik doğrulama bileşenleri
+└── dynamic/         # Dinamik bileşenler
+```
+
+### Styling Kuralları
+- **SADECE** TailwindCSS kullan, custom CSS yazma
+- Shadcn/ui component'lerini tercih et
+- Responsive design için: mobile-first yaklaşım
+- Custom renk sistemi: tailwind.config.ts'teki renkleri kullan
+- Breakpoints: xs, sm, md, lg, xl, 2xl + custom (mobile, tablet, desktop)
+
+### Proje Renk Paleti
+```
+Primary: #0F172A (slate-900)
+Secondary: #06B6D4 (cyan-500) 
+Accent: #8B5CF6 (violet-500)
+Success: #10B981 (emerald-500)
+Warning: #F59E0B (amber-500)
+Danger: #EF4444 (red-500)
+```
+
+## Klasör Yapısı & Routing
+
+### App Router Yapısı
+```
+src/app/
+├── (shop)/          # Ana mağaza rotaları
+├── (learn)/         # Öğrenme/eğitim içerikleri  
+├── (payment)/       # Ödeme işlemleri
+├── (policy-law)/    # Politika ve yasal sayfalar
+├── admin/           # Admin paneli (protected)
+└── maintenance/     # Bakım sayfası
+```
+
+### Dosya Adlandırma
+- Klasörler: kebab-case
+- Component dosyaları: PascalCase.tsx
+- Utility dosyaları: camelCase.ts
+- Sayfalar: page.tsx, layout.tsx, loading.tsx, error.tsx
+
+## API & Backend Entegrasyonu
+
+### Service Layer
+- `src/lib/service.ts` içindeki fetchData() fonksiyonunu kullan
+- Axios ile HTTP istekleri yap
+- Error handling mutlaka yap
+- Loading states yönet
+
+### Authentication
+- JWT token tabanlı authentication
+- Middleware ile protected routes
+- Admin rol kontrolü: role === 'admin'
+- Session yönetimi: getUserSession() kullan
+
+## E-ticaret Spesifik Kurallar
+
+### Ürün Kategorileri
+```
+Ana Kategoriler:
+- elektronik-komponentler
+- mini-robotlar  
+- hazir-kartlar
+- 3d-baski-urunler
+- hobi-urunler
+- main-collections
+- yeni-urunler
+- indirimli-urunler
+```
+
+### Zorluk Seviyeleri
+- baslangic (başlangıç)
+- orta
+- ileri
+- profesyonel
+
+### Özel Etiketler
+- yeni, populer, indirimli, stokta-az
+- ucretsiz-kargo, hizli-teslimat, toplu-siparis
+
+## SEO & Performance
+
+### Meta Tags
+- Her sayfa için uygun title ve description
+- OpenGraph tags (sosyal medya paylaşımları)
+- Twitter Card tags
+- Canonical URLs
+
+### Performance
+- next/image kullan (lazy loading otomatik)
+- Dynamic imports ile code splitting
+- Bundle size'ı kontrol et
+- Core Web Vitals'a dikkat et
+
+## Analytics & Tracking
+
+### Mevcut Entegrasyonlar
+- Facebook Pixel (FacebookPixel.tsx)
+- Google Tag Manager (GTM-WQPN3425)
+- Klaviyo (KlaviyoScript.tsx)
+- Custom tracking (trackCookie)
+
+### A/B Testing
+- UTM parametresi: utm_user=ab_test_user
+- Cookie: is_ab_test_user
+
+## Security & Error Handling
+
+### Middleware Kuralları
+- Protected routes: /account, /admin/*, /login, /signup
+- Admin access control
+- Token verification
+- Maintenance mode check
+
+### Error Handling
+- Try-catch blocks mutlaka kullan
+- User-friendly error messages
+- Error boundaries implement et
+- Loading ve error states yönet
+
+## Coding Best Practices
+
+### Code Quality
+- ESLint kurallarına uy
+- Clean code principles
+- SOLID principles
+- DRY (Don't Repeat Yourself)
+
+### Comments & Documentation
+- TSDoc comments kullan
+- Complex logic'i açıkla
+- API endpoints'i dokümante et
+- Type definitions'ları açıkla
+
+### Testing (Eğer eklenecekse)
+- Jest + React Testing Library
+- Unit tests için: components, utilities
+- Integration tests için: API calls
+- E2E tests için: Playwright/Cypress
+
+## Environment & Deployment
+
+### Environment Variables
+```
+NEXT_PUBLIC_NEXT_BASE_URL (site URL'i)
+ALLOWED_DOMAIN (image domain)
+TEST_MODE (test modu)
+UNDER_MAINTENANCE (bakım modu)
+```
+
+### Production Considerations
+- Build optimizations
+- Image optimizations
+- Cache strategies
+- Error monitoring
+- Performance monitoring
+
+## Türkçe Dil Desteği
+- Turkish content için uygun character encoding
+- RTL text desteği (gerekirse)
+- Turkish date/time formats
+- Currency: TL (Türk Lirası)
+
+## PayTR Payment Integration
+- PayTR API entegrasyonu
+- Payment form validation
+- Success/failure handling
+- Transaction logging
+
+## Çalışırken Dikkat Edilecek Noktalar
+
+1. **MUTLAKA** TypeScript kullan
+2. **MUTLAKA** responsive design yap
+3. **MUTLAKA** error handling yap
+4. **MUTLAKA** loading states ekle
+5. **MUTLAKA** SEO meta tags ekle
+6. **MUTLAKA** accessibility (a11y) kurallarına uy
+7. **MUTLAKA** performance'ı düşün
+8. **MUTLAKA** güvenlik kontrollerini yap
+
+## Component Example Template
+```tsx
+'use client'
+
+import { useState, useEffect } from 'react'
+import { Button } from '@/components/ui/button'
+import { cn } from '@/lib/utils'
+
+interface ComponentProps {
+  title: string
+  className?: string
+  onAction?: () => void
+}
+
+export default function ComponentName({
+  title,
+  className,
+  onAction
+}: ComponentProps) {
+  const [loading, setLoading] = useState(false)
+
+  const handleAction = async () => {
+    try {
+      setLoading(true)
+      await onAction?.()
+    } catch (error) {
+      console.error('Error:', error)
+    } finally {
+      setLoading(false)
+    }
+  }
+
+  return (
+    <div className={cn("default-classes", className)}>
+      <h2 className="text-header-two text-text-color">
+        {title}
+      </h2>
+      <Button 
+        onClick={handleAction}
+        disabled={loading}
+        className="mt-4"
+      >
+        {loading ? 'Loading...' : 'Action'}
+      </Button>
+    </div>
+  )
+}
+```
+
+Bu kuralları takip ederek proje ile tutarlı ve kaliteli kod yazabilirsin. 

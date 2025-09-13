@@ -1,0 +1,12 @@
+BERE:
+Başlangıç: 36 zincir
+
+UYARI: SADECE İLMEKLERİN ÖN DÜĞÜMLERİNE BATARAK İLERLEYİN
+Sıra 1: Geri dön, ilk zinciri atlayıp 33 tırabzan
+Sıra 2: 1 zincir, 35 tırabzan
+Sıra 3: Renk değiştir, 1 zincir, 35 tırabzan
+Sıra 4: 1 zincir, 35 tırabzan
+
+Sıra 3 ve 4'ü bere kafanızın ölçüsüne gelene kadar tekrar edin (2 sırada bir renk değiştirerek devam edin). 
+Kafanızın etrafına tutarak ölçün, istediğiniz ölçüye geldiğinde tamamını başlangıç kenarı ile birleştirin.
+Tepe kısmını iğne ile büzüştürerek dikin.

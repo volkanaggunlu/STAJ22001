@@ -1,0 +1,112 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --foreground-rgb: 0, 0, 0;
+  --background-start-rgb: 255, 255, 255; /* 214, 219, 220; */
+  --background-end-rgb: 255, 255, 255; 
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+@layer base {
+  :root {
+    /* Electronics Theme Variables */
+    --background: 210 40% 98%; /* frame-bg-color: #F8FAFC */
+    --foreground: 215 25% 27%; /* text-color: #1F2937 */
+    --card: 0 0% 100%; /* white-color: #FFFFFF */
+    --card-foreground: 215 25% 27%; /* text-color: #1F2937 */
+    --popover: 0 0% 100%; /* white-color: #FFFFFF */
+    --popover-foreground: 215 25% 27%; /* text-color: #1F2937 */
+    --primary: 222 84% 5%; /* primary-color: #0F172A */
+    --primary-foreground: 0 0% 100%; /* white-color: #FFFFFF */
+    --secondary: 188 94% 43%; /* secondary-color: #06B6D4 */
+    --secondary-foreground: 0 0% 100%; /* white-color: #FFFFFF */
+    --muted: 214 32% 91%; /* custom-gray-color: #E2E8F0 */
+    --muted-foreground: 215 16% 47%; /* text-light: #6B7280 */
+    --accent: 262 83% 58%; /* accent-color: #8B5CF6 */
+    --accent-foreground: 0 0% 100%; /* white-color: #FFFFFF */
+    --destructive: 0 84% 60%; /* danger-color: #EF4444 */
+    --destructive-foreground: 0 0% 98%;
+    --border: 214 32% 91%; /* custom-gray-color: #E2E8F0 */
+    --input: 214 32% 91%; /* custom-gray-color: #E2E8F0 */
+    --ring: 222 84% 5%; /* primary-color: #0F172A */
+    
+    /* Chart colors for electronics theme */
+    --chart-1: 188 94% 43%; /* secondary-color: #06B6D4 */
+    --chart-2: 222 84% 5%; /* primary-color: #0F172A */
+    --chart-3: 262 83% 58%; /* accent-color: #8B5CF6 */
+    --chart-4: 158 64% 52%; /* success-color: #10B981 */
+    --chart-5: 43 96% 56%; /* warning-color: #F59E0B */
+    
+    --radius: 0.5rem;
+    
+    /* Sidebar variables */
+    --sidebar-background: 210 40% 98%;
+    --sidebar-foreground: 215 25% 27%;
+    --sidebar-primary: 222 84% 5%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 214 32% 91%;
+    --sidebar-accent-foreground: 215 25% 27%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+  
+  .dark {
+    --background: 222 84% 5%; /* Dark slate */
+    --foreground: 210 40% 98%;
+    --card: 215 28% 17%;
+    --card-foreground: 210 40% 98%;
+    --popover: 215 28% 17%;
+    --popover-foreground: 210 40% 98%;
+    --primary: 210 40% 98%;
+    --primary-foreground: 222 84% 5%;
+    --secondary: 215 28% 17%;
+    --secondary-foreground: 210 40% 98%;
+    --muted: 215 28% 17%;
+    --muted-foreground: 217 9% 45%;
+    --accent: 215 28% 17%;
+    --accent-foreground: 210 40% 98%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 215 28% 17%;
+    --input: 215 28% 17%;
+    --ring: 216 12% 84%;
+    --chart-1: 188 94% 43%;
+    --chart-2: 262 83% 58%;
+    --chart-3: 158 64% 52%;
+    --chart-4: 43 96% 56%;
+    --chart-5: 0 84% 60%;
+    --sidebar-background: 222 84% 5%;
+    --sidebar-foreground: 210 40% 98%;
+    --sidebar-primary: 188 94% 43%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 215 28% 17%;
+    --sidebar-accent-foreground: 210 40% 98%;
+    --sidebar-border: 215 28% 17%;
+    --sidebar-ring: 217.2 91.2% 59.8%; 
+  } 
+}
+
+@layer base {
+  * {
+    @apply border-border; 
+  }
+  body {
+    @apply bg-background text-foreground; 
+  } 
+}
+
+@keyframes snowfall {
+  0% {
+    transform: translate3d(var(--left-ini), 0, 0);
+  }
+  100% {
+    transform: translate3d(var(--left-end), 110vh, 0);
+  }
+}

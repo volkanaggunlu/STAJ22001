@@ -1,0 +1,84 @@
+import { Lesson, ShortVideo, Section } from "./_types"
+import { overview, halkaBaslangici, tigVeIpTutmak, zincir, ikinciZincir, sikIgne, altiliHalkaninKalani, artirma, belirtecTasima, altiliSira2, altiliTarifOkuma, fullSikIgne, dogruTarafYanlisTaraf, eksiltme, elyafDoldur, govdeKapat, hizliZincirHalka, ikiliTirabzan, kaydirma, altiliParantezliTarifOkuma, ikiliTirabzanArtirması, sekizliParantezliTarifOkuma, sekizliSira3, artirmaliSekizliDorduncuSira, altiliSira3, artirmaliAltiliDorduncuSira,  } from "./_shared_05_2025"
+
+const uzayliCorcinaOverview: ShortVideo = {
+    id: "0-0-0",
+    videoId: "non existent for now",
+    overlays: []
+}
+
+const uzayliCorcinaHalkaBaslangici: Section = {
+    id: "0-1",
+    name: "Halka Başlangıcı",
+    shortVideos: [
+        {
+            ...halkaBaslangici.shortVideos[0],
+            overlays: [
+                { start: 0, end: 58, text: "Zincir Halka Yap", size: "large" },
+                { start: 0, end: 58, text: "Başlangıç rengin: PEMBE", size: "medium" } // KONTROL NOKTASI
+            ]
+        },
+        {
+            ...halkaBaslangici.shortVideos[1],
+            overlays: [
+                { start: 0, end: 43, text: "Adım 1.", size: "medium" },
+                { start: 0, end: 43, text: "Başlangıç düğümü yap", size: "medium" },
+                { start: 0, end: 43, text: "Başlangıç rengin: PEMBE", size: "medium" },
+            ]
+        },
+    ]
+}
+
+export const uzayliCorcina: Lesson = {
+    link: "uz7465",
+    ytLink: "https://youtu.be/URpK80bg1hI?feature=shared&t=743",
+    topics: [
+        {
+            name: "Temeller",
+            sections: [
+                // {
+                //     id: "0-0",
+                //     name: "Önizleme",
+                //     shortVideos: [
+                //         uzayliCorcinaOverview
+                //     ]
+                // },
+                overview,
+                uzayliCorcinaHalkaBaslangici,
+                tigVeIpTutmak,
+                zincir,
+                ikinciZincir,
+                sikIgne,
+                altiliHalkaninKalani,
+                artirma,
+                belirtecTasima,
+                altiliSira2,
+                altiliTarifOkuma,
+                altiliParantezliTarifOkuma,
+            ],
+        },
+        {
+            name: "Sıra Sende",
+            sections: [
+                altiliSira3,
+            ]
+        },
+        {
+            name: "Uzun Video",
+            sections: [
+                {
+                    id: "2-0",
+                    name: "Uzaylı Corcina",
+                    shortVideos: [
+                        {
+                            id: "2-0-0",
+                            videoId: "this attribute is meaningless here",
+                            overlays: [],
+                            final: true,
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+}

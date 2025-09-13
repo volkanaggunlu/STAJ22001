@@ -1,0 +1,47 @@
+KARDAN ADAM AMIGURUMI
+
+Kafa ve Gövde
+Sıra 1: 6 sık iğneli sihirli halka = 6
+Sıra 2: Artırma 6 kez tekrarla = 12
+Sıra 3: (Sık iğne, artırma) 6 kez tekrarla = 18
+Sıra 4: (İki sık iğne, artırma) 6 kez tekrarla = 24
+Sıra 5: (3 sık iğne, artırma) 6 kez tekrarla = 30
+Sıra 6-9: Tüm ilmeklere sık iğne = 30 
+Sıra 10: (3 sık iğne, eksiltme) 6 kez tekrarla = 24
+Sıra 11: (2 sık iğne, eksiltme) 6 kez tekrarla = 18
+Sıra 12: (Sık iğne, eksiltme) 6 kez tekrarla = 12 
+Sıra 13: (Sık iğne, artırma) 6 kez tekrarla = 18
+Sıra 14: (2 sık iğne, artırma) 6 kez tekrarla = 24
+Sıra 15: (3 sık iğne, artırma) 6 kez tekrarla = 30
+Sıra 16: (4 sık iğne, artırma) 6 kez tekrarla = 36
+Sıra 17-20: Tüm ilmeklere sık iğne = 36
+Sıra 21: (4 sık iğne, eksiltme) 6 kez tekrarla = 30
+Sıra 22: (3 sık iğne, eksiltme) 6 kez tekrarla = 24
+Sıra 23: (2 sık iğne, eksiltme) 6 kez tekrarla = 18
+Sıra 24: (Sık iğne, eksiltme) 6 kez tekrarla = 12
+Sıra 25: Eksiltme 6 kez tekrarla = 6 
+
+
+Şapka
+Beyaz ip ile başlayın.
+Sıra 1: 6 sık iğneli sihirli halka = 6
+Sıra 2: Artırma 6 kez tekrarla = 12
+Sıra 3-4: Tüm ilmeklere sık iğne = 12
+Sıra 5: Eksiltme 6 kez tekrarla = 6
+Kırmızı ipe geçin.
+Sıra 6: Tüm ilmeklere sık iğne = 6
+Sıra 7: (2 sık iğne, artırma) 2 kez tekrarla = 8
+Sıra 8: (3 sık iğne, artırma) 2 kez tekrarla = 10
+Sıra 9: (4 sık iğne, artırma) 2 kez tekrarla = 12
+Sıra 10: (5 sık iğne, artırma) 2 kez tekrarla = 14
+Sıra 11: (6 sık iğne, artırma) 2 kez tekrarla = 16
+Sıra 12: (7 sık iğne, artırma) 2 kez tekrarla = 18
+Sıra 13: (2 sık iğne, artırma) 6 kez tekrarla = 24
+Sıra 14: (3 sık iğne, artırma) 6 kez tekrarla = 30
+Sıra 15-16: Tüm ilmeklere sık iğne = 30
+Sıra 17: Tüm ilmeklere tırabzan = 30
+Dikmek için kuyruk bırakarak kapatın.
+
+
+Atkı
+Zincir 50

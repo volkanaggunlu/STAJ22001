@@ -1,0 +1,109 @@
+<svg width="400" height="100" viewBox="0 0 400 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background with subtle gradient -->
+  <rect width="400" height="100" fill="url(#modernGradient)" rx="20"/>
+  
+  <!-- Sophisticated circuit pattern -->
+  <g transform="translate(30, 18)">
+    <!-- Main microchip with modern design -->
+    <rect x="12" y="20" width="32" height="32" fill="url(#chipGradient)" rx="6"/>
+    <rect x="16" y="24" width="24" height="24" fill="url(#chipInner)" rx="4"/>
+    
+    <!-- Elegant connection nodes -->
+    <circle cx="8" cy="28" r="3.5" fill="url(#nodeGradient)"/>
+    <circle cx="8" cy="36" r="3.5" fill="url(#nodeGradient)"/>
+    <circle cx="8" cy="44" r="3.5" fill="url(#nodeGradient)"/>
+    <circle cx="52" cy="28" r="3.5" fill="url(#nodeGradient)"/>
+    <circle cx="52" cy="36" r="3.5" fill="url(#nodeGradient)"/>
+    <circle cx="52" cy="44" r="3.5" fill="url(#nodeGradient)"/>
+    
+    <!-- Smooth circuit traces with glow effect -->
+    <path d="M11.5 28 L12 28" stroke="url(#traceGradient)" stroke-width="3" stroke-linecap="round"/>
+    <path d="M11.5 36 L12 36" stroke="url(#traceGradient)" stroke-width="3" stroke-linecap="round"/>
+    <path d="M11.5 44 L12 44" stroke="url(#traceGradient)" stroke-width="3" stroke-linecap="round"/>
+    <path d="M44 28 L48.5 28" stroke="url(#traceGradient)" stroke-width="3" stroke-linecap="round"/>
+    <path d="M44 36 L48.5 36" stroke="url(#traceGradient)" stroke-width="3" stroke-linecap="round"/>
+    <path d="M44 44 L48.5 44" stroke="url(#traceGradient)" stroke-width="3" stroke-linecap="round"/>
+    
+    <!-- Modern component indicators -->
+    <rect x="20" y="14" width="7" height="4" fill="#FFB800" rx="2"/>
+    <rect x="33" y="14" width="7" height="4" fill="#FFB800" rx="2"/>
+    <rect x="20" y="54" width="7" height="4" fill="#FFB800" rx="2"/>
+    <rect x="33" y="54" width="7" height="4" fill="#FFB800" rx="2"/>
+    
+    <!-- Decorative geometric elements -->
+    <polygon points="22,30 26,26 30,30 26,34" fill="url(#accentGradient)" opacity="0.8"/>
+    <polygon points="34,42 38,38 42,42 38,46" fill="url(#accentGradient)" opacity="0.8"/>
+  </g>
+  
+  <!-- Elegant Typography - Extra Large -->
+  <text x="120" y="55" font-family="'Inter', 'SF Pro Display', -apple-system, sans-serif" font-size="38" font-weight="700" fill="url(#textGradient)">
+    TechStore
+  </text>
+  
+  <!-- Refined subtitle with letter spacing - Extra Large -->
+  <text x="120" y="78" font-family="'Inter', 'SF Pro Display', -apple-system, sans-serif" font-size="16" font-weight="500" fill="#64748B" letter-spacing="1.6px">
+    ELECTRONIC COMPONENTS
+  </text>
+  
+  <!-- Subtle accent line -->
+  <rect x="120" y="62" width="60" height="2" fill="url(#accentGradient)" opacity="0.6"/>
+  
+  <!-- Gradients and Effects -->
+<defs>
+    <!-- Modern background gradient -->
+    <linearGradient id="modernGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFFFFF"/>
+      <stop offset="50%" style="stop-color:#F8FAFC"/>
+      <stop offset="100%" style="stop-color:#F1F5F9"/>
+    </linearGradient>
+    
+    <!-- Sophisticated chip gradient -->
+    <linearGradient id="chipGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#3B82F6"/>
+      <stop offset="50%" style="stop-color:#2563EB"/>
+      <stop offset="100%" style="stop-color:#1D4ED8"/>
+    </linearGradient>
+    
+    <!-- Inner chip gradient -->
+    <linearGradient id="chipInner" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1E40AF"/>
+      <stop offset="100%" style="stop-color:#1E3A8A"/>
+    </linearGradient>
+    
+    <!-- Node gradient for depth -->
+    <radialGradient id="nodeGradient" cx="50%" cy="30%" r="70%">
+      <stop offset="0%" style="stop-color:#10B981"/>
+      <stop offset="70%" style="stop-color:#059669"/>
+      <stop offset="100%" style="stop-color:#047857"/>
+    </radialGradient>
+    
+    <!-- Trace gradient with glow effect -->
+    <linearGradient id="traceGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#34D399"/>
+      <stop offset="50%" style="stop-color:#10B981"/>
+      <stop offset="100%" style="stop-color:#059669"/>
+    </linearGradient>
+    
+    <!-- Text gradient for premium look -->
+    <linearGradient id="textGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1E293B"/>
+      <stop offset="100%" style="stop-color:#475569"/>
+    </linearGradient>
+    
+    <!-- Accent gradient -->
+    <linearGradient id="accentGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#F59E0B"/>
+      <stop offset="100%" style="stop-color:#D97706"/>
+    </linearGradient>
+    
+    <!-- Subtle shadow -->
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="1" stdDeviation="1" flood-color="#00000010"/>
+    </filter>
+</defs>
+  
+  <!-- Apply shadow to main elements -->
+  <style>
+    .chip-shadow { filter: url(#shadow); }
+  </style>
+</svg>

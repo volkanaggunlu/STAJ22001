@@ -1,0 +1,140 @@
+# Dependencies
+node_modules/
+ecommerce-backend/node_modules/
+ecommerce-frontend/node_modules/
+
+# Production builds
+build/
+dist/
+out/
+ecommerce-backend/build/
+ecommerce-backend/dist/
+ecommerce-frontend/.next/
+ecommerce-frontend/build/
+ecommerce-frontend/out/
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+ecommerce-backend/.env
+ecommerce-backend/.env.*
+ecommerce-frontend/.env
+ecommerce-frontend/.env.*
+
+# Next.js specific
+ecommerce-frontend/.next/
+ecommerce-frontend/out/
+ecommerce-frontend/.swc/
+
+# Tailwind CSS
+ecommerce-frontend/styles/globals.css.map
+
+# Backend specific - Node.js/Express
+ecommerce-backend/logs/
+ecommerce-backend/src/logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# MongoDB
+ecommerce-backend/data/
+*.db
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory used by tools like istanbul
+coverage/
+ecommerce-backend/coverage/
+ecommerce-frontend/coverage/
+.nyc_output
+
+# Dependency directories
+jspm_packages/
+
+# Optional npm cache directory
+.npm
+
+# Optional eslint cache
+.eslintcache
+
+# Microbundle cache
+.rpt2_cache/
+.rts2_cache_cjs/
+.rts2_cache_es/
+.rts2_cache_umd/
+
+# Optional REPL history
+.node_repl_history
+
+# Output of 'npm pack'
+*.tgz
+
+# Yarn Integrity file
+.yarn-integrity
+
+# parcel-bundler cache (https://parceljs.org/)
+.cache
+.parcel-cache
+
+# Next.js build output
+.next
+
+# Nuxt.js build / generate output
+.nuxt
+dist
+
+# Storybook build outputs
+.out
+.storybook-out
+
+# Temporary folders
+tmp/
+temp/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# TypeScript
+*.tsbuildinfo
+
+# Optional stylelint cache
+.stylelintcache
+
+# SvelteKit build / generate output
+.svelte-kit
+
+# Vercel
+.vercel
+ecommerce-backend/src/logs/combined.log
